@@ -3,6 +3,7 @@ All notable changes to this project will be documented in this file.
 
 | Version | Release Date | Release Notes | Fixed | Known bugs |
 | ------- | ------------ | ------------- | ----- | ---------- |
+| v1.0.2  | 2026-12-09   | **StrongSwan Version**: 6.2.0 </br> **StrongSwan-exporter Version**: v1.0.0 </br> **Golang Version**: 1.27.4 </br> **Ubuntu Version**: 26.04 </br> Automated dependency update: </br> strongSwan 6.1.0 → 6.2.0 ([NEWS](https://github.com/strongswan/strongswan/blob/6.2.0/NEWS)) | See linked upstream release notes. | None known |
 | v1.0.1  | 2026-11-19   | **StrongSwan Version**: 6.1.0 </br> **StrongSwan-exporter Version**: v1.0.0 </br> **Golang Version**: 1.27.4 </br> **Ubuntu Version**: 26.04 </br> Automated dependency update: </br> Go 1.27.2 → 1.27.4 ([release notes](https://go.dev/doc/go1.27)) | First full release | None known |
 | v1.0.0  | 2026-10-13   | **StrongSwan Version**: 6.1.0 </br> **StrongSwan-exporter Version**: v1.0.0 </br> **Golang Version**: 1.27.2 </br> **Ubuntu Version**: 26.04 </br> Automated dependency update: </br> Go 1.25 → 1.27 ([release notes](https://go.dev/doc/go1.27)) | First full release | None known |
 | v0.0.7  | 2026-10-09   | **StrongSwan Version**: 6.1.0 </br> **StrongSwan-exporter Version**: v1.0.0 </br> **Golang Version**: 1.27 </br> **Ubuntu Version**: 26.04 </br> Automated dependency update: </br> Go 1.25 → 1.27 ([release notes](https://go.dev/doc/go1.27)) | See linked upstream release notes. | None known |

@@ -8,12 +8,12 @@
 #
 
 # Container image version
-IMAGE_VERSION='v1.0.1'
+IMAGE_VERSION='v1.0.2'
 
 # StrongSwan version (CI passes both values to server/strongswan.dockerfile;
 # keep the ARG defaults there in sync for local builds)
-STRONGSWAN_VERSION='6.1.0'
-STRONGSWAN_SHA256='d9484eea319481bda86f992fa69cbdbdd9c0d6f8b9a4bd793a7df45c0760d963'
+STRONGSWAN_VERSION='6.2.0'
+STRONGSWAN_SHA256='d405b2e3e741a2b97bd12e283dc7ab92af343f6372bd73c22a4c5c9293730557'
 
 # strongswan-exporter release tag (https://github.com/ThaseG/strongswan-exporter)
 EXPORTER_VERSION='v1.0.0'
