@@ -3,7 +3,7 @@
 ARG UBUNTU_VERSION=26.04
 # Go release for the exporter build (golang:<version>-trixie). CI passes
 # GO_VERSION from versions.sh; keep this default in sync for local builds.
-ARG GO_VERSION=1.27.4
+ARG GO_VERSION=1.27.5
 
 # ============================================
 # Stage 1: Build StrongSwan
@@ -15,7 +15,7 @@ ARG GO_VERSION=1.27.4
 # ============================================
 FROM ubuntu:${UBUNTU_VERSION} AS strongswan-builder
 
-ARG STRONGSWAN_VERSION=6.1.0
+ARG STRONGSWAN_VERSION=6.2.0
 ARG STRONGSWAN_SHA256=d9484eea319481bda86f992fa69cbdbdd9c0d6f8b9a4bd793a7df45c0760d963
 
 ENV DEBIAN_FRONTEND=noninteractive
@@ -68,7 +68,7 @@ FROM golang:${GO_VERSION}-trixie AS go-builder
 
 # Exporter release tag. CI passes EXPORTER_VERSION from versions.sh; keep
 # this default in sync for local builds.
-ARG EXPORTER_VERSION=v1.0.0
+ARG EXPORTER_VERSION=v1.0.1
 ARG TARGETOS=linux
 ARG TARGETARCH=amd64
 
